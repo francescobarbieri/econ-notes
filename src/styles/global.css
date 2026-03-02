@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-logo: CormorantGaramond;
+  --text-color: rgb(17, 17, 17);
+  --bg-surface-base: rgb(252, 252, 252);
+}
+
+a {
+  color: blue;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+@font-face {
+  font-family: CormorantGaramond;
+  font-style: normal;
+  font-weight: 1 999;
+  font-display: swap;
+  src: url("/econ-notes/fonts/CormorantGaramond/CormorantGaramond.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 1 999;
+  font-display: swap;
+  src: url("/econ-notes/fonts/Inter/Inter.ttf") format("truetype");
+}

@@ -1,0 +1,9 @@
+---
+import Layout from '../layouts/Layout.astro';
+const query = Astro.url.searchParams.get("q") ?? "";
+const base = import.meta.env.BASE_URL;
+---
+
+<Layout>
+  Hey!
+</Layout>
