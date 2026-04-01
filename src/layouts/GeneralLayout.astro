@@ -1,7 +1,7 @@
 ---
 import "../styles/global.css";
-import Footer from "../components/footer.astro";
 import Topbar from "../components/topbar.astro";
+import SideMenu from "../components/side-menu.astro";
 const base = import.meta.env.BASE_URL;
 ---
 
@@ -17,23 +17,14 @@ const base = import.meta.env.BASE_URL;
 	</head>
 	<body class="flex h-full flex-col">
     <Topbar />
-    <article class="w-full h-full">
+    <article class="w-full h-full mt-16">
       <div class="relative xl:flex xl:gap-0">
-        <aside class="sticky top-16 hidden h-[calc(100vh-4rem)] shrink-0 overflow-hidden xl:block">
-          <nav class="bg-surface-base h-full w-90 overflow-y-auto px-6 pb-32 pt-8">
-            <ul class="space-y-2 text-sm">
-              <li class="flex items-start gap-2 overflow-hidden">
-                <div class="bg-gray-900 mt-2 h-1 w-1 shrink-0 transition-opacity opacity-100"></div>
-                <a href="#" class="transition-opacity hover:opacity-100 opacity-100">Instagram</a>
-              </li>
-            </ul>
-          </nav>
-        </aside>
+        <SideMenu />
         <div class="relative top-16 min-w-0 flex-1 pb-32 pt-8 md:px-8">
           <div class="mx-auto max-w-225 xl:max-w-350 xl:px-6">
             <article>
               <div class="flow-root">
-                <slot/>
+                <slot />
               </div>
             </article>
           </div>
